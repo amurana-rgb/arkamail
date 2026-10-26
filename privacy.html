@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · ArkaMail</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="logo.png" width="32" height="32" alt=""> ArkaMail</a>
+    <nav>
+      <a href="./">Home</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Termini</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="card">
+      <h1 class="title">Informativa sulla privacy</h1>
+      <p class="updated">Ultimo aggiornamento: 26 ottobre 2026</p>
+
+      <p>
+        ArkaMail è un client di posta elettronica, calendario e contatti per Windows, sviluppato come progetto personale e non
+        commerciale. Questa informativa spiega quali dati tratta il programma e come.
+      </p>
+
+      <h2>In breve</h2>
+      <ul>
+        <li>ArkaMail funziona interamente sul tuo computer: l'autore non gestisce server e non riceve i tuoi dati.</li>
+        <li>I dati dei tuoi account vengono scaricati dai server del tuo provider e salvati solo sul tuo PC.</li>
+        <li>Nessuna pubblicità, nessuna profilazione, nessuna statistica d'uso, nessuna vendita o cessione di dati.</li>
+      </ul>
+
+      <h2>Dati a cui accede il programma</h2>
+      <p>Quando colleghi un account, ArkaMail accede, solo per mostrarteli e permetterti di gestirli:</p>
+      <ul>
+        <li><strong>Profilo di base</strong>: nome e indirizzo email, per identificare l'account.</li>
+        <li><strong>Posta</strong>: leggere, inviare, organizzare ed eliminare i messaggi (accesso IMAP/SMTP).</li>
+        <li><strong>Calendario</strong>: visualizzare, creare, modificare ed eliminare eventi.</li>
+        <li><strong>Contatti</strong>: visualizzare e modificare la rubrica.</li>
+        <li><strong>Attività</strong>: visualizzare e modificare le liste di attività (Google Tasks, Microsoft To Do).</li>
+      </ul>
+
+      <h2>Dove vengono conservati</h2>
+      <p>
+        Messaggi, eventi, contatti e impostazioni sono salvati sul tuo computer, nella cartella
+        <code>%APPDATA%\ArkaMail</code>. Password, token di accesso e chiavi di cifratura sono protetti con la protezione dati di
+        Windows (DPAPI) e leggibili solo dal tuo utente Windows. I dati viaggiano esclusivamente tra il tuo PC e i server del
+        provider del tuo account (per esempio Google o Microsoft), su connessioni cifrate.
+      </p>
+
+      <h2>Assistente AI (facoltativo)</h2>
+      <p>
+        Le funzioni di intelligenza artificiale (correzione, riscrittura, riassunti, risposte suggerite) sono disattivate finché non
+        configuri tu un provider con la tua chiave personale (per esempio Anthropic, OpenAI oppure Ollama in locale). Il testo
+        dell'email interessata viene inviato a quel provider <strong>solo quando premi un pulsante AI</strong>, e il trattamento è
+        regolato dalle condizioni del provider che hai scelto. Con Ollama il testo non lascia il tuo computer.
+      </p>
+
+      <h2>Dati utente di Google</h2>
+      <p>
+        ArkaMail usa i dati ricevuti dalle API di Google solo per fornire le funzioni di client di posta, calendario, contatti e
+        attività visibili all'utente nel programma. Questi dati non vengono trasferiti a terzi, non vengono usati per pubblicità,
+        non vengono letti da persone e non vengono usati per addestrare modelli di intelligenza artificiale, salvo l'invio di
+        singoli messaggi al provider AI scelto dall'utente quando lo richiede esplicitamente, come descritto sopra.
+      </p>
+      <p class="note">
+        L'uso e il trasferimento ad altre app delle informazioni ricevute dalle API di Google da parte di ArkaMail rispetta le
+        <a href="https://developers.google.com/terms/api-services-user-data-policy">Norme sui dati utente dei servizi API di Google</a>,
+        inclusi i requisiti di Uso limitato.
+      </p>
+
+      <h2>Dati utente di Microsoft</h2>
+      <p>
+        Per gli account Outlook.com e Microsoft 365, ArkaMail accede a posta, calendario, contatti e attività tramite i servizi
+        Microsoft con le stesse regole: solo sul tuo computer, solo per le funzioni del programma, senza cessione a terzi.
+      </p>
+
+      <h2>Revocare l'accesso e cancellare i dati</h2>
+      <ul>
+        <li>Rimuovi l'account da ArkaMail (Impostazioni → Account): i dati scaricati vengono eliminati dal computer.</li>
+        <li>Revoca l'accesso dal tuo account Google su <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>
+          o dal tuo account Microsoft su <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.</li>
+        <li>Per cancellare tutto, disinstalla ArkaMail ed elimina la cartella <code>%APPDATA%\ArkaMail</code>.</li>
+      </ul>
+
+      <h2>Minori</h2>
+      <p>ArkaMail non è destinato a minori di 14 anni e non raccoglie consapevolmente dati che li riguardano.</p>
+
+      <h2>Modifiche</h2>
+      <p>Eventuali modifiche a questa informativa saranno pubblicate su questa pagina, con la data di aggiornamento.</p>
+
+      <h2>Contatti</h2>
+      <p>Per domande sulla privacy: <a href="mailto:alemurana@gmail.com">alemurana@gmail.com</a>.</p>
+    </article>
+  </main>
+
+  <footer>
+    ArkaMail · progetto personale non commerciale · <a href="./">Home</a> · <a href="terms.html">Termini</a>
+  </footer>
+</body>
+</html>
