@@ -20,7 +20,7 @@
   <main>
     <article class="card">
       <h1 class="title">Informativa sulla privacy</h1>
-      <p class="updated">Ultimo aggiornamento: 26 ottobre 2026</p>
+      <p class="updated">Ultimo aggiornamento: 21 dicembre 2026</p>
 
       <p>
         ArkaMail è un client di posta elettronica, calendario e contatti per Windows, sviluppato come progetto personale e non
@@ -29,7 +29,8 @@
 
       <h2>In breve</h2>
       <ul>
-        <li>ArkaMail funziona interamente sul tuo computer: l'autore non gestisce server e non riceve i tuoi dati.</li>
+        <li>ArkaMail funziona interamente sul tuo computer: l'autore non riceve i tuoi dati.
+          L'unica eccezione è la data di inizio della prova di <a href="#demo">ArkaMail Demo</a>.</li>
         <li>I dati dei tuoi account vengono scaricati dai server del tuo provider e salvati solo sul tuo PC.</li>
         <li>Nessuna pubblicità, nessuna profilazione, nessuna statistica d'uso, nessuna vendita o cessione di dati.</li>
       </ul>
@@ -50,6 +51,20 @@
         <code>%APPDATA%\ArkaMail</code>. Password, token di accesso e chiavi di cifratura sono protetti con la protezione dati di
         Windows (DPAPI) e leggibili solo dal tuo utente Windows. I dati viaggiano esclusivamente tra il tuo PC e i server del
         provider del tuo account (per esempio Google o Microsoft), su connessioni cifrate.
+      </p>
+
+      <h2 id="demo">ArkaMail Demo</h2>
+      <p>
+        La versione di prova si può usare per 15 giorni. Per contarli, all'avvio e ogni sei ore invia a un server dell'autore
+        un'impronta del PC: un codice calcolato dal numero della scheda madre (o, se manca, di Windows), dal quale non si risale al
+        numero. Il server conserva solo quel codice e la data di inizio della prova, per due anni al massimo, e serve soltanto a
+        impedire di ricominciarla. Non riceve nome, indirizzi, password o email. Il server è ospitato da Cloudflare, che come ogni
+        servizio in rete tratta l'indirizzo IP per la connessione; l'autore non lo conserva. Per domande o richieste
+        scrivi all'indirizzo in fondo alla pagina.
+      </p>
+      <p>
+        La data di inizio è salvata anche sul PC, in <code>%LOCALAPPDATA%\IMASoftware</code> e nel registro di Windows
+        (<code>HKCU\Software\IMASoftware</code>): queste due copie restano dopo la disinstallazione. Tutto il resto viene eliminato.
       </p>
 
       <h2>Assistente AI (facoltativo)</h2>
